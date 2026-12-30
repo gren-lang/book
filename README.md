@@ -21,6 +21,12 @@ For local development, start the dev server with:
 npm run dev
 ```
 
+This will start on `localhost:4321`. You can specify your own host/port with something like:
+
+```
+npm run dev -- --host 0.0.0.0 --port 8000 --allowed-hosts my-machine.local
+```
+
 ## Deploy
 
 To generate a production build in `docs/`, run:
